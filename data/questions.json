@@ -1,0 +1,161 @@
+{
+  "rounds": [
+    {
+      "id": "my7qseaz",
+      "text": "Co jemy na śniadanie?",
+      "answers": [
+        { "text": "Jebańca", "points": 32 },
+        { "text": "Kawa i szlug", "points": 24 },
+        { "text": "Nic", "points": 15 },
+        { "text": "Gówienko", "points": 12 },
+        { "text": "Jajecznica", "points": 10 },
+        { "text": "Tosty", "points": 7 }
+      ]
+    },
+    {
+      "id": "my7raobl",
+      "text": "Co jest najlepsze do picia?",
+      "answers": [
+        { "text": "Picie", "points": 25 },
+        { "text": "Dzik", "points": 22 },
+        { "text": "Kakałko", "points": 18 },
+        { "text": "Kolka", "points": 15 },
+        { "text": "Kawa", "points": 12 },
+        { "text": "Verdin", "points": 8 }
+      ]
+    },
+    {
+      "id": "my7rt6yv",
+      "text": "Jacy są popularni żule?",
+      "answers": [
+        { "text": "Orzeł", "points": 22 },
+        { "text": "FBI", "points": 20 },
+        { "text": "Maciek", "points": 17 },
+        { "text": "Piston", "points": 15 },
+        { "text": "Brek", "points": 14 },
+        { "text": "Disco żul", "points": 12 }
+      ]
+    },
+    {
+      "id": "my7rg5gd",
+      "text": "Jakie hobby mają warszawiacy?",
+      "answers": [
+        { "text": "Kawa speciality", "points": 20 },
+        { "text": "Matcha", "points": 18 },
+        { "text": "Hyrox", "points": 17 },
+        { "text": "Pilates reformer", "points": 16 },
+        { "text": "Ceramika", "points": 15 },
+        { "text": "Padel", "points": 14 }
+      ]
+    },
+    {
+      "id": "my7sf22z",
+      "text": "Co jest jednocześnie nazwą zwierzęcia i przedmiotu?",
+      "answers": [
+        { "text": "Mysz", "points": 35 },
+        { "text": "Zebra", "points": 25 },
+        { "text": "Żuraw", "points": 20 },
+        { "text": "Wąż", "points": 12 },
+        { "text": "Mucha", "points": 8 }
+      ]
+    },
+    {
+      "id": "my7qyf60",
+      "text": "Jaki jest najlepszy środek transportu?",
+      "answers": [
+        { "text": "Kukirin", "points": 27 },
+        { "text": "Samochód", "points": 22 },
+        { "text": "Samolot", "points": 18 },
+        { "text": "Taksówka", "points": 15 },
+        { "text": "Pociąg", "points": 11 },
+        { "text": "Rower", "points": 7 }
+      ]
+    },
+    {
+      "id": "my7rpel9",
+      "text": "Jakie są popularne marki zegarków?",
+      "answers": [
+        { "text": "Rolex", "points": 25 },
+        { "text": "Cartier", "points": 20 },
+        { "text": "Patek Philippe", "points": 18 },
+        { "text": "Omega", "points": 15 },
+        { "text": "Casio", "points": 12 },
+        { "text": "Tissot", "points": 10 }
+      ]
+    },
+    {
+      "id": "my7s377k",
+      "text": "Co śmierdzi, ale ludzie to lubią?",
+      "answers": [
+        { "text": "Papierosy", "points": 22 },
+        { "text": "Benzyna", "points": 19 },
+        { "text": "Ser pleśniowy", "points": 17 },
+        { "text": "Stare skarpety", "points": 15 },
+        { "text": "Stopy", "points": 12 },
+        { "text": "Pot", "points": 9 },
+        { "text": "Durian", "points": 6 }
+      ]
+    }
+  ],
+  "final": [
+    {
+      "id": "myamzkds",
+      "text": "Co kupujemy w Żabce?",
+      "answers": [
+        { "text": "Hot dog", "points": 24 },
+        { "text": "Alkohol", "points": 20 },
+        { "text": "Pizza Książul", "points": 18 },
+        { "text": "Energol", "points": 16 },
+        { "text": "Słodycze", "points": 12 },
+        { "text": "Czipsy", "points": 10 }
+      ]
+    },
+    {
+      "id": "myamzta7",
+      "text": "Jacy są najwięksi polacy?",
+      "answers": [
+        { "text": "Papież", "points": 25 },
+        { "text": "Skolim", "points": 23 },
+        { "text": "Lewandowski", "points": 18 },
+        { "text": "Pudzian", "points": 14 },
+        { "text": "Książulo", "points": 11 },
+        { "text": "Kubica", "points": 9 }
+      ]
+    },
+    {
+      "id": "myan2o1p",
+      "text": "Jaki jest najgorszy naród?",
+      "answers": [
+        { "text": "Ruscy", "points": 30 },
+        { "text": "Brytole", "points": 25 },
+        { "text": "Żydzi", "points": 23 },
+        { "text": "Francuzi", "points": 13 },
+        { "text": "Amerykanie", "points": 9 }
+      ]
+    },
+    {
+      "id": "myan3e2b",
+      "text": "Podaj dystans biegu",
+      "answers": [
+        { "text": "Maraton", "points": 35 },
+        { "text": "100m", "points": 25 },
+        { "text": "Pólmaraton", "points": 16 },
+        { "text": "400m", "points": 10 },
+        { "text": "800m", "points": 8 },
+        { "text": "Kilometr", "points": 6 }
+      ]
+    },
+    {
+      "id": "myan62bd",
+      "text": "Podaj postanowienie noworoczne",
+      "answers": [
+        { "text": "Schudnąć", "points": 26 },
+        { "text": "Ćwiczyć", "points": 23 },
+        { "text": "Oszczędzać", "points": 18 },
+        { "text": "Nie palić", "points": 14 },
+        { "text": "Zdrowiej jeść", "points": 11 },
+        { "text": "Nie pić", "points": 8 }
+      ]
+    }
+  ]
+}

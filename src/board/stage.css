@@ -1,0 +1,284 @@
+/* Wszystko w cqw, czyli w setnych szerokości sceny: tak samo na 4K i w podglądzie. */
+
+.board {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #0b0714;
+}
+
+.board[data-idle='true'] {
+  cursor: none;
+}
+
+.board .stage {
+  width: min(100vw, calc(100vh * 16 / 9));
+}
+
+.notice {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  margin: 0;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #fff;
+  color: #17111f;
+  font-size: 18px;
+  font-weight: 600;
+  box-shadow: 0 6px 30px #000a;
+}
+
+.stage {
+  container-type: inline-size;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #1a0d2c;
+  user-select: none;
+  --red-light: 0.62;
+  --blue-light: 0.62;
+}
+
+.stage[data-lead='red'] {
+  --red-light: 1;
+  --blue-light: 0.22;
+}
+
+.stage[data-lead='blue'] {
+  --red-light: 0.22;
+  --blue-light: 1;
+}
+
+/* Studio: czerwona strona, niebieska strona, fiolet pośrodku. */
+.studio {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60cqw 34cqw at 50% -6%, #a03bd0 0%, #5a1f8f 38%, transparent 75%), #1a0d2c;
+}
+
+.studio::before,
+.studio::after {
+  content: '';
+  position: absolute;
+  top: -12cqw;
+  width: 62cqw;
+  height: 80cqw;
+  border-radius: 50%;
+  transition: opacity 0.9s ease;
+}
+
+.studio::before {
+  left: -30cqw;
+  opacity: var(--red-light);
+  background: radial-gradient(closest-side, #ff3b4a 0%, #c0142c 45%, #7a0b28 72%, transparent 100%);
+}
+
+.studio::after {
+  right: -30cqw;
+  opacity: var(--blue-light);
+  background: radial-gradient(closest-side, #3f86ff 0%, #1a4be0 45%, #14268c 72%, transparent 100%);
+}
+
+.topbar,
+.screen,
+.caption {
+  position: absolute;
+}
+
+.topbar {
+  inset: 1.1cqw 2.5cqw auto;
+  height: 9.4cqw;
+  display: grid;
+  grid-template-columns: 1fr 14cqw 1fr;
+  gap: 1.6cqw;
+}
+
+.plate {
+  display: flex;
+  align-items: center;
+  gap: 1.4cqw;
+  padding: 0 0.7cqw 0 2cqw;
+  border-radius: 1.2cqw;
+  transition:
+    filter 0.6s ease,
+    box-shadow 0.6s ease;
+}
+
+.plate strong {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: min(5.4cqw, calc(45cqw / var(--length)));
+  line-height: 1.2;
+  color: #fff;
+}
+
+.plate strong[data-lines='2'] {
+  font-size: min(3.8cqw, calc(45cqw / var(--length)));
+  line-height: 1.05;
+  padding-bottom: 0.5cqw;
+}
+
+.plate strong span {
+  display: block;
+  white-space: nowrap;
+}
+
+.plate-red {
+  background: linear-gradient(#f0485a, #b3142c);
+}
+
+.plate-blue {
+  flex-direction: row-reverse;
+  padding: 0 2cqw 0 0.7cqw;
+  text-align: right;
+  background: linear-gradient(#4b87ff, #1b41c4);
+}
+
+.stage[data-lead='red'] .plate-blue,
+.stage[data-lead='blue'] .plate-red {
+  filter: brightness(0.72) saturate(0.85);
+}
+
+.stage[data-lead='red'] .plate-red,
+.stage[data-lead='blue'] .plate-blue {
+  box-shadow: 0 0 0 0.25cqw #fff;
+}
+
+.digits {
+  height: 8cqw;
+  width: 13.4cqw;
+  padding: 0.35cqw;
+  border-radius: 0.7cqw;
+  background: #08080a;
+}
+
+.pot {
+  position: relative;
+  display: grid;
+  justify-items: center;
+}
+
+.pot .digits {
+  width: 14cqw;
+}
+
+.pot span {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 1.5cqw;
+  line-height: 1;
+  color: #e6d9f5;
+}
+
+.pot[data-urgent='true'] .digits {
+  box-shadow: 0 0 0 0.3cqw var(--red);
+}
+
+.dots {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.dots canvas {
+  display: block;
+}
+
+.screen {
+  top: 11.6cqw;
+  left: 50%;
+  width: 95cqw;
+  height: 39.9cqw;
+  translate: -50% 0;
+  padding: 0.7cqw 1cqw;
+  border: 0.45cqw solid transparent;
+  border-radius: 1.6cqw;
+  /* Listwa LED w kolorach obu drużyn wokół czarnej ramy. */
+  background:
+    linear-gradient(#08080a, #08080a) padding-box,
+    linear-gradient(90deg, #ff5263, #c9b4ff 38%, #c9b4ff 62%, #4d8dff) border-box;
+  box-shadow: 0 0 3cqw #0009;
+}
+
+.caption {
+  inset: auto 2.9cqw 0.75cqw;
+  height: 3.6cqw;
+  display: grid;
+  place-items: center;
+}
+
+.caption p {
+  margin: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: min(3.2cqw, calc(205cqw / var(--length)));
+  line-height: 1.1;
+  color: #fff;
+  animation: caption-in 0.5s ease-out;
+}
+
+@keyframes caption-in {
+  from {
+    opacity: 0;
+    translate: 0 1.5cqw;
+  }
+}
+
+/* Błysk świateł przy trafieniu, pudle i wygranej. */
+.pulse {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.pulse-correct,
+.pulse-award,
+.pulse-win {
+  background: radial-gradient(70cqw 40cqw at 50% 50%, #fff27a, transparent 80%);
+  animation: pulse 0.8s ease-out;
+}
+
+.pulse-wrong {
+  background: #ff1f35;
+  animation: pulse 0.9s ease-out;
+}
+
+.pulse-win {
+  animation-iteration-count: 4;
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.75;
+  }
+}
+
+.confetti {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.confetti i {
+  position: absolute;
+  top: -3cqw;
+  width: 0.9cqw;
+  height: 1.5cqw;
+  animation: confetti 4s linear 2 both;
+}
+
+@keyframes confetti {
+  to {
+    transform: translate(var(--drift), 64cqw) rotate(var(--spin));
+  }
+}
